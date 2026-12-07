@@ -182,10 +182,16 @@ document.addEventListener("DOMContentLoaded", () => {
             title: "Linda Mensah's Bio",
             text: "Linda is a volunteer Writer at The Akili Foundation. She enjoys creating meaningful content and supporting communication activities that help share the foundation's programmes, stories and community impact."
         },
-        jordon: {
-            title: "Jordon Aryeetey's Bio",
-            text: "Jordon is a volunteer Graphic Designer at The Akili Foundation. He is interested in creative design, visual storytelling and producing engaging materials that support the foundation's educational and community initiatives."
-        }
+        
+jordon: {
+    title: "Jordon Aryeetey's Bio",
+    text: "Jordon is a volunteer Graphic Designer at The Akili Foundation. He is interested in creative design, visual storytelling and producing engaging materials that support the foundation's educational and community initiatives."
+},
+opponwaa: {
+    title: "Opponwaa Amoabeng Forson's Bio",
+    text: "Opponwaa Amoabeng Forson is a volunteer Developer at The Akili Foundation. She is interested in using her technology skills to support community growth, solve everyday problems, and create solutions that make a positive difference."
+}
+
     };
 
     const overlay = document.getElementById("bioOverlay");
